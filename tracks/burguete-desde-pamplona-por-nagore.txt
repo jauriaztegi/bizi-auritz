@@ -1,4 +1,4 @@
-nombre: Burguete desde Pamplona por Nagore
+nombre: De Pamplona a Burguete por Nagore
 dificultad: Moderado
 tipo: e-MTB
 wikiloc: https://loc.wiki/t/286597438?wa=sc
