@@ -229,6 +229,29 @@
   .btn-wikiloc { background: #ff6b00; color: white; }
   .btn-gpx { background: #0284c7; color: white; }
 
+  .selected-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    background: #e0f2fe;
+    color: #075985;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .selected-bar button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
   .no-routes {
     text-align: center;
     padding: 30px;
@@ -341,7 +364,27 @@
     }).addTo(mainMap);
   }
 
+  let selectedId = null;
+
+  // Los desplegables llaman a esta: al cambiar un filtro se quita la selección
   function filterRoutes() {
+    selectedId = null;
+    applyFilters();
+  }
+
+  // Al pulsar un track en el mapa, la lista muestra solo esa ruta
+  function selectRoute(id) {
+    selectedId = id;
+    applyFilters();
+    document.getElementById('routeList').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function clearSelection() {
+    selectedId = null;
+    applyFilters();
+  }
+
+  function applyFilters() {
     const tipo = document.getElementById('typeFilter').value;
     const diff = document.getElementById('diffFilter').value;
     const dist = document.getElementById('distFilter').value;
@@ -349,6 +392,7 @@
     const time = document.getElementById('timeFilter').value;
 
     const filtered = routes.filter(r => {
+      if (selectedId && r.id !== selectedId) return false;
       if (tipo !== 'all' && r.tipo !== tipo) return false;
       if (diff !== 'all' && r.diff !== diff) return false;
 
@@ -373,6 +417,13 @@
 function renderRoutes(data) {
   const list = document.getElementById('routeList');
   list.innerHTML = '';
+
+  if (selectedId) {
+    const bar = document.createElement('div');
+    bar.className = 'selected-bar';
+    bar.innerHTML = `<span>Ruta seleccionada en el mapa</span><button onclick="clearSelection()">Mostrar todas</button>`;
+    list.appendChild(bar);
+  }
 
   // 1. Limpiar marcadores y tracks anteriores del mapa principal
   mainMarkers.forEach(m => mainMap.removeLayer(m));
@@ -402,8 +453,16 @@ function renderRoutes(data) {
         .then(geojsonData => {
           if (token !== renderToken) return;
           const trackLayer = L.geoJSON(geojsonData, {
-            style: { color: '#0284c7', weight: 3, opacity: 0.7 }
+            style: { color: '#0284c7', weight: 3, opacity: 0.7 },
+            interactive: false
           }).addTo(mainMap);
+
+          // Capa transparente más ancha para que sea fácil pulsar el track
+          const hitLayer = L.geoJSON(geojsonData, {
+            style: { color: '#0284c7', weight: 18, opacity: 0 }
+          }).addTo(mainMap);
+          hitLayer.on('click', () => selectRoute(r.id));
+          mainMarkers.push(hitLayer);
 
           // Guardar capa para limpiarla cuando se apliquen filtros
           mainMarkers.push(trackLayer);
