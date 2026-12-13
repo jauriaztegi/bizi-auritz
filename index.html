@@ -74,6 +74,17 @@
   }
 
   /* LISTADO DE RUTAS */
+  .info-note {
+    margin: 10px 12px 0;
+    background: #f1f5f9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    color: #334155;
+  }
+  .info-note summary { cursor: pointer; font-weight: 600; }
+  .info-note p { margin: 8px 0 0; line-height: 1.4; }
+
   .route-list { 
     padding: 12px; 
     display: flex; 
@@ -319,6 +330,13 @@
 
 <!-- MAPA GENERAL -->
 <div id="map"></div>
+
+<!-- NOTA SOBRE LOS DATOS -->
+<details class="info-note">
+  <summary>ℹ️ Cómo leer los datos</summary>
+  <p>Todas son rutas de <strong>MTB</strong>. Los tiempos son <strong>totales</strong> (con paradas, fotos y avituallamiento), no solo el tiempo en movimiento.</p>
+  <p>La etiqueta <strong>MTB</strong> indica que el tiempo corresponde a un ritmo de piernas, sin motor. La etiqueta <strong>e-MTB</strong> indica que la ruta se hizo con bici eléctrica, así que el tiempo y el esfuerzo serán distintos.</p>
+</details>
 
 <!-- LISTADO -->
 <div class="route-list" id="routeList"></div>
