@@ -188,7 +188,8 @@
     background: white;
     width: 100%;
     max-width: 600px;
-    max-height: 90vh;
+    max-height: 88vh;
+    max-height: 88dvh;   /* altura visible real en el móvil (descuenta la barra del navegador) */
     border-top-left-radius: 16px;
     border-top-right-radius: 16px;
     overflow-y: auto;
@@ -709,6 +710,9 @@ function renderRoutes(data) {
 
     // Mostrar el contenedor modal
     document.getElementById('modalOverlay').classList.add('active');
+
+    // La ficha siempre se abre desde arriba (si no, recuerda el scroll de la anterior)
+    document.querySelector('.modal-content').scrollTop = 0;
 
     setTimeout(() => {
       // 1. Inicializar mapa si no existe
