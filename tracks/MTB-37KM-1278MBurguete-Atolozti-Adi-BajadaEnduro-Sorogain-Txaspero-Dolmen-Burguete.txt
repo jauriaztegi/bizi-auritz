@@ -1,0 +1,6 @@
+nombre: Sorogain por el collado de Xaxperro, subida hacia el Adi y sendero Balseta
+dificultad: dificil
+tipo: MTB
+wikiloc:
+tiempo: 4h 05m
+descripcion: Ruta desde Burguete llegando a Sorogain tras pasar por el collado de Atalotzi y bajanod por el collado de Aldaparrico (bajada muy complicada). Subida hacia el Adi por el collado de Lizartzu para bajar por el sendero La Balseta. De vuelta por el camino de la cantera con un bucle extra en Artxilo.

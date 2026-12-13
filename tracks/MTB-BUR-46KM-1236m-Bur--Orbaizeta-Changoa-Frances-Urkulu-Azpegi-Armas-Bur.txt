@@ -1,0 +1,7 @@
+nombre: Clásica Txangoa sumando Urkulu
+dificultad: dificil
+tipo: MTB
+wikiloc:
+tiempo:
+descripcion: Ruta desde Burguete hacia la Fábrica de Armas de Orbaiceta por el divertido sendero de Arlagain. De ahí se sube por la pista hacia Txangoa para coger el Camino de Santiago en Izandorre dirección Francia hasta el cruce con la carretera al Urkulu. Desde el collado de Arnoztegi bajamos el sendero hasta la pista que sube hacia Azpegi para coger la GRT8 hasta la Fábrica de Armas. Volveremos por la pista.
+El tiempo es estimado.
