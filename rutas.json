@@ -64,6 +64,22 @@
   "startLng": -1.33398
  },
  {
+  "id": "fabrica-armas-de-orbaitzeta",
+  "name": "Fabrica Armas de Orbaitzeta",
+  "distKm": 23,
+  "denvM": 657,
+  "timeMin": 140,
+  "timeStr": "2h 20m MTB",
+  "diff": "Fácil",
+  "tipo": "MTB",
+  "desc": "Ruta sencilla entre Burguete y la Fábrica de Armas de Orbaiceta, la ida bajando por la divertida senda de Arlagain la vuelta por la pista que está marcada como Eurovelo 3. Del Collado de Nabala vamos a la bajada por Oyarburu que hoy no disfrutamos mucho por cruzarnos con mucho paseante.",
+  "geojsonUrl": "tracks/fabrica-armas-de-orbaitzeta.geojson",
+  "gpxUrl": "tracks/fabrica-armas-de-orbaitzeta.gpx",
+  "wikilocUrl": "https://loc.wiki/t/280084439?wa=sc",
+  "startLat": 42.98991,
+  "startLng": -1.33305
+ },
+ {
   "id": "FabricaArrazola",
   "name": "Fabrica Armas de Orbaitzeta desde Burguete por Argalain y senderos hasta Arrazola",
   "distKm": 37,
