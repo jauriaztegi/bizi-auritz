@@ -63,6 +63,18 @@ def desnivel_positivo(pts):
     return total
 
 
+def suavizar(pts, ventana=3):
+    """Media móvil de la altitud (quita el ruido del GPS para el perfil)."""
+    out = []
+    for i, p in enumerate(pts):
+        if p[2] is None:
+            out.append(p)
+            continue
+        vecinos = [q[2] for q in pts[max(0, i - ventana): i + ventana + 1] if q[2] is not None]
+        out.append((p[0], p[1], sum(vecinos) / len(vecinos)))
+    return out
+
+
 def simplificar(pts):
     out = [pts[0]]
     for p in pts[1:-1]:
@@ -101,9 +113,9 @@ def tipo_norm(t):
 
 
 DIFICULTADES = {
-    "facil": "Fácil", "sencilla": "Fácil", "suave": "Fácil",
-    "media": "Media", "moderada": "Media", "normal": "Media",
-    "dura": "Dura", "dificil": "Dura", "exigente": "Dura",
+    "facil": "Fácil", "sencilla": "Fácil", "sencillo": "Fácil", "suave": "Fácil",
+    "media": "Media", "medio": "Media", "moderada": "Media", "moderado": "Media", "normal": "Media",
+    "dura": "Dura", "duro": "Dura", "dificil": "Dura", "exigente": "Dura",
 }
 
 
@@ -136,7 +148,8 @@ def main():
 
         geojson = {"type": "Feature", "properties": {"name": d.get("nombre", gpx.stem)},
                    "geometry": {"type": "LineString",
-                                "coordinates": [[round(p[1], 5), round(p[0], 5)] for p in simplificar(pts)]}}
+                                "coordinates": [[round(p[1], 5), round(p[0], 5)] + ([round(p[2])] if p[2] is not None else [])
+                                                for p in simplificar(suavizar(pts))]}}
         (TRACKS / f"{gpx.stem}.geojson").write_text(json.dumps(geojson, separators=(",", ":")), encoding="utf-8")
 
         rutas.append({
