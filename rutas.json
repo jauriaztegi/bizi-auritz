@@ -1,5 +1,21 @@
 [
  {
+  "id": "circo-de-xuringoa-y-sendero-de-artxilo-desde-burguete",
+  "name": "Circo de Xuringoa y sendero de Artxilo",
+  "distKm": 13,
+  "denvM": 337,
+  "timeMin": 70,
+  "timeStr": "1h 10m e-MTB",
+  "diff": "Fácil",
+  "tipo": "e-MTB",
+  "desc": "Ruta desde Burguete por la cuesta del cable y el circo de Xuringoa para bajar desde el dolmen de Mendiaundi por el divertido sendero hasta la pista del dolmen de Artxilo",
+  "geojsonUrl": "tracks/circo-de-xuringoa-y-sendero-de-artxilo-desde-burguete.geojson",
+  "gpxUrl": "tracks/circo-de-xuringoa-y-sendero-de-artxilo-desde-burguete.gpx",
+  "wikilocUrl": "https://loc.wiki/t/299453883?wa=sc",
+  "startLat": 42.98999,
+  "startLng": -1.33282
+ },
+ {
   "id": "Corona",
   "name": "Corona desde Burguete volviendo por Lusarreta",
   "distKm": 36,
