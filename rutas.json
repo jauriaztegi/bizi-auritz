@@ -144,22 +144,6 @@
   "startLng": -1.33305
  },
  {
-  "id": "FabricaArrazola",
-  "name": "Fabrica Armas de Orbaitzeta desde Burguete por Argalain y senderos hasta Arrazola",
-  "distKm": 37,
-  "denvM": 990,
-  "timeMin": 202,
-  "timeStr": "3h 22m MTB",
-  "diff": "Fácil",
-  "tipo": "MTB",
-  "desc": "Ruta con la fantástica bajada de Arlagain a la Fábrica de Armas, luego por asfalto hasta pasar el collado de Azpegi. En la bajada del collado se coge la GR12 (y GRT8) para rodear el monte Mendilatz hasta Arrazola combinando preciosos senderos con pistas por un paraje muy bonito. La vuelta desde la Fábrica por la Eurovelo 3 sin olvidarnos de la ultima bajada desde el collado de Nabala por Txolus",
-  "geojsonUrl": "tracks/FabricaArrazola.geojson",
-  "gpxUrl": "tracks/FabricaArrazola.gpx",
-  "wikilocUrl": "https://loc.wiki/t/230576176?wa=sc",
-  "startLat": 42.98905,
-  "startLng": -1.33397
- },
- {
   "id": "lusarreta-esnotz-erro-zilbeti-y-sorogain-desde-auritz",
   "name": "Lusarreta, Esnotz, Erro, Zilbeti y Sorogain",
   "distKm": 45,
