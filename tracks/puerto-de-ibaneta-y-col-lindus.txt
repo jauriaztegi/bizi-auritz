@@ -1,0 +1,6 @@
+nombre: Puerto de Ibañeta y Col Lindus
+dificultad: Facil
+tipo: MTB
+wikiloc: https://loc.wiki/t/228452151?wa=sc
+tiempo: 2h 20m
+descripcion: Ruta variada y fácil que combina pistas y senderos por un entorno maravilloso. Ruta para disfrutar.
