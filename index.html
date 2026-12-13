@@ -21,44 +21,42 @@
   header { 
     background: #1e293b; 
     color: white; 
-    padding: 16px; 
+    padding: 10px 12px; 
     text-align: center; 
-    font-size: 1.3rem; 
+    font-size: 1.05rem; 
     font-weight: 700;
     letter-spacing: 0.5px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
   }
 
-  /* BARRA DE FILTROS */
+  /* BARRA DE FILTROS (compacta: 3 columnas, el nombre del filtro va dentro del desplegable) */
   .filters-container { 
-    padding: 12px; 
+    padding: 8px; 
     background: #ffffff; 
-    display: flex; 
-    gap: 8px; 
-    flex-wrap: wrap; 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 6px; 
     border-bottom: 1px solid #e2e8f0;
   }
   
-  .filter-group {
-    flex: 1 1 calc(50% - 6px);
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-  
-  .filter-group label {
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: #64748b;
-    text-transform: uppercase;
+  .filter-group { display: block; }
+  .filter-group label { display: none; }
+  select.active { border-color: #0284c7; background-color: #e0f2fe; color: #075985; font-weight: 600; }
+  .btn-reset {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #475569;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
   }
 
   select { 
     width: 100%;
-    padding: 8px 10px; 
+    padding: 7px 4px; 
     border-radius: 6px; 
     border: 1px solid #cbd5e1; 
-    font-size: 0.85rem; 
+    font-size: 0.8rem; 
     background-color: #f8fafc;
     color: #334155;
     outline: none;
@@ -69,7 +67,8 @@
 
   /* MAPA PRINCIPAL */
   #map { 
-    height: 220px; 
+    height: 45vh; 
+    min-height: 260px; 
     width: 100%; 
     z-index: 1;
   }
@@ -269,7 +268,7 @@
   <div class="filter-group">
     <label>Tipo</label>
     <select id="typeFilter" onchange="filterRoutes()">
-      <option value="all">Todos</option>
+      <option value="all">Tipo</option>
       <option value="MTB">MTB</option>
       <option value="e-MTB">e-MTB</option>
     </select>
@@ -278,7 +277,7 @@
   <div class="filter-group">
     <label>Dificultad</label>
     <select id="diffFilter" onchange="filterRoutes()">
-      <option value="all">Todas</option>
+      <option value="all">Dificultad</option>
       <option value="Fácil">Fácil</option>
       <option value="Media">Media</option>
       <option value="Dura">Dura</option>
@@ -288,7 +287,7 @@
   <div class="filter-group">
     <label>Distancia</label>
     <select id="distFilter" onchange="filterRoutes()">
-      <option value="all">Cualquiera</option>
+      <option value="all">Distancia</option>
       <option value="short">< 20 km</option>
       <option value="medium">20 - 40 km</option>
       <option value="long">> 40 km</option>
@@ -298,7 +297,7 @@
   <div class="filter-group">
     <label>Desnivel</label>
     <select id="denvFilter" onchange="filterRoutes()">
-      <option value="all">Cualquiera</option>
+      <option value="all">Desnivel</option>
       <option value="low">< 500 m</option>
       <option value="mid">500 - 1000 m</option>
       <option value="high">> 1000 m</option>
@@ -308,12 +307,14 @@
   <div class="filter-group">
     <label>Tiempo</label>
     <select id="timeFilter" onchange="filterRoutes()">
-      <option value="all">Cualquiera</option>
+      <option value="all">Tiempo</option>
       <option value="short">< 2h</option>
       <option value="medium">2h - 3h30m</option>
       <option value="long">> 3h30m</option>
     </select>
   </div>
+
+  <button class="btn-reset" onclick="resetFilters()">✕ Limpiar</button>
 </div>
 
 <!-- MAPA GENERAL -->
@@ -372,6 +373,12 @@
     applyFilters();
   }
 
+  function resetFilters() {
+    ['typeFilter', 'diffFilter', 'distFilter', 'denvFilter', 'timeFilter']
+      .forEach(id => document.getElementById(id).value = 'all');
+    filterRoutes();
+  }
+
   // Al pulsar un track en el mapa, la lista muestra solo esa ruta
   function selectRoute(id) {
     selectedId = id;
@@ -385,6 +392,9 @@
   }
 
   function applyFilters() {
+    document.querySelectorAll('.filters-container select')
+      .forEach(sel => sel.classList.toggle('active', sel.value !== 'all'));
+
     const tipo = document.getElementById('typeFilter').value;
     const diff = document.getElementById('diffFilter').value;
     const dist = document.getElementById('distFilter').value;
