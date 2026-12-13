@@ -244,6 +244,15 @@
 <!-- BARRA DE FILTROS COMPLETA -->
 <div class="filters-container">
   <div class="filter-group">
+    <label>Tipo</label>
+    <select id="typeFilter" onchange="filterRoutes()">
+      <option value="all">Todos</option>
+      <option value="MTB">MTB</option>
+      <option value="e-MTB">e-MTB</option>
+    </select>
+  </div>
+
+  <div class="filter-group">
     <label>Dificultad</label>
     <select id="diffFilter" onchange="filterRoutes()">
       <option value="all">Todas</option>
@@ -333,12 +342,14 @@
   }
 
   function filterRoutes() {
+    const tipo = document.getElementById('typeFilter').value;
     const diff = document.getElementById('diffFilter').value;
     const dist = document.getElementById('distFilter').value;
     const denv = document.getElementById('denvFilter').value;
     const time = document.getElementById('timeFilter').value;
 
     const filtered = routes.filter(r => {
+      if (tipo !== 'all' && r.tipo !== tipo) return false;
       if (diff !== 'all' && r.diff !== diff) return false;
 
       if (dist === 'short' && r.distKm >= 20) return false;

@@ -2,7 +2,7 @@
 """Genera rutas.json y un GeoJSON ligero por ruta a partir de tracks/*.gpx + tracks/*.txt.
 
 Cada ruta = un GPX y un txt con el mismo nombre. Solo hace falta en el txt:
-  nombre, dificultad (Fácil/Media/Dura), tipo (BTT/e-MTB), wikiloc, descripcion
+  nombre, dificultad (Fácil/Media/Dura), tipo (MTB/e-MTB), wikiloc, descripcion
 Opcionales (si los pones, mandan sobre el cálculo): tiempo, distancia, desnivel
 """
 import json
@@ -19,7 +19,7 @@ TRACKS = ROOT / "tracks"
 MIN_SPACING_M = 15      # separación mínima entre puntos del GeoJSON simplificado
 ASC_THRESHOLD_M = 2     # ignora variaciones de altura menores (ruido del GPS)
 # Tiempo estimado (si no pones "tiempo"): horas = km / VELOCIDAD + desnivel / SUBIDA
-RITMO = {"BTT": (18, 700), "e-MTB": (18, 900)}   # (km/h, m de subida por hora)
+RITMO = {"MTB": (18, 700), "e-MTB": (18, 900)}   # (km/h, m de subida por hora)
 
 
 def norm(s):
@@ -97,7 +97,7 @@ def fmt_tiempo(minutos, tipo):
 
 
 def tipo_norm(t):
-    return "e-MTB" if norm(t or "").replace("-", "") in ("emtb", "ebike", "electrica") else "BTT"
+    return "e-MTB" if norm(t or "").replace("-", "") in ("emtb", "ebike", "electrica") else "MTB"
 
 
 def dificultad_norm(d):
