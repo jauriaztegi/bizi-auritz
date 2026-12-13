@@ -1,0 +1,6 @@
+nombre: Collado de Nabala, Collado Atalozti y Collado Aldaparri
+dificultad: Facil
+tipo: MTB
+wikiloc: https://loc.wiki/t/228612392?wa=sc
+tiempo: 2h 05m
+descripcion: Ruta fácil y disfrutona, nada exigente, variada y divertida en algunos tramos.
