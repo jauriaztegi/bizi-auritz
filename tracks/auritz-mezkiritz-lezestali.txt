@@ -1,0 +1,6 @@
+nombre: Espinal, Mezkiritz y cueva Lezestali
+dificultad: Facil
+tipo: MTB
+wikiloc: https://loc.wiki/t/27619469?wa=sc
+tiempo: 2h 40m
+descripcion: Ruta por el camino de Santiago hasta cerca de Mezkiritz al que se accede por la carretera. Se continúa hasta encontrarse con la pista a Lusarreta. Ahí hice un desvío para encontrar la Cueva Lezestali.
