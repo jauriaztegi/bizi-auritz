@@ -1,5 +1,6 @@
 nombre: Clásica Txangoa sumando Urkulu
 dificultad: dificil
+autor: Manex
 tipo: MTB
 wikiloc:
 tiempo:
