@@ -74,6 +74,11 @@
   }
 
   /* LISTADO DE RUTAS */
+  .site-footer { margin: 24px 12px 28px; padding-top: 14px; border-top: 1px solid #e2e8f0; font-size: 0.78rem; color: #64748b; line-height: 1.45; }
+  .site-footer p { margin: 0 0 8px; }
+  .site-footer a { color: #0284c7; }
+  .modal-warning { font-size: 0.78rem; color: #92400e; background: #fef3c7; border-radius: 8px; padding: 8px 10px; margin: 10px 0 0; }
+
   .author { font-size: 0.82rem; color: #64748b; margin: 2px 0 8px; }
   .author:empty { display: none; }
 
@@ -348,6 +353,12 @@
 <!-- LISTADO -->
 <div class="route-list" id="routeList"></div>
 
+<!-- PIE: AVISO Y CONTACTO -->
+<footer class="site-footer">
+  <p><strong>Aviso:</strong> la información de esta web es orientativa y la comparte un grupo de aficionados, sin ánimo de lucro. Los tracks, distancias, desniveles y tiempos pueden contener errores o haber cambiado (pistas cortadas, desprendimientos, obras, caza, ganado, barro, nieve...). Antes de salir, comprueba el estado del recorrido y la meteorología, y asegúrate de que es adecuado para tu nivel y tu bici. Usa estas rutas bajo tu propia responsabilidad: los autores no se hacen responsables de accidentes, daños o pérdidas derivados de su uso. Respeta la normativa, las propiedades privadas y a los demás usuarios del monte.</p>
+  <p>¿Has encontrado un error, quieres proponer una ruta o tienes una sugerencia? Escribe a <a id="contactLink" href="#">(cargando...)</a></p>
+</footer>
+
 <!-- FICHA DETALLADA (MODAL) -->
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal-content">
@@ -366,6 +377,7 @@
       <a id="modalWikiloc" href="#" target="_blank" class="btn-link btn-wikiloc">🔗 Ver ruta en Wikiloc</a>
       <a id="modalGpx" href="#" download class="btn-link btn-gpx">📥 Descargar archivo GPX</a>
     </div>
+    <p class="modal-warning">⚠️ Información orientativa: comprueba el estado de la ruta antes de salir. Úsala bajo tu responsabilidad.</p>
   </div>
 </div>
 
@@ -747,6 +759,10 @@ function renderRoutes(data) {
   }
 
   window.onload = async () => {
+    const mail = ['gps.jpmartin', 'gmail.com'].join('@');
+    const cl = document.getElementById('contactLink');
+    cl.href = 'mailto:' + mail + '?subject=' + encodeURIComponent('Rutas Bizi Auritz');
+    cl.textContent = mail;
     initMainMap();
     try {
       routes = await (await fetch('rutas.json')).json();
