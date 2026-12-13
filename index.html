@@ -574,7 +574,9 @@ function renderRoutes(data) {
     `;
     document.getElementById('modalDesc').innerText = r.desc;
 
-    document.getElementById('modalWikiloc').href = r.wikilocUrl;
+    const wl = document.getElementById('modalWikiloc');
+    wl.href = r.wikilocUrl || '#';
+    wl.style.display = r.wikilocUrl ? '' : 'none';   // sin enlace de Wikiloc, el botón se oculta
     document.getElementById('modalGpx').href = r.gpxUrl;
 
     // Mostrar el contenedor modal
