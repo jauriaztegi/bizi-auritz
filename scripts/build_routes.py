@@ -3,7 +3,7 @@
 
 Cada ruta = un GPX y un txt con el mismo nombre. Solo hace falta en el txt:
   nombre, dificultad (Fácil/Media/Dura), tipo (MTB/e-MTB), wikiloc, descripcion
-Opcionales (si los pones, mandan sobre el cálculo): tiempo, distancia, desnivel
+Opcionales: autor (quien hizo/pasó la ruta); y, si los pones, mandan sobre el cálculo: tiempo, distancia, desnivel
 """
 import json
 import math
@@ -160,6 +160,7 @@ def main():
             "diff": dificultad_norm(d.get("dificultad")),
             "tipo": tipo,
             "desc": d.get("descripcion", ""),
+            "autor": d.get("autor", ""),
             "geojsonUrl": f"tracks/{quote(gpx.stem)}.geojson",
             "gpxUrl": f"tracks/{quote(gpx.stem)}.gpx",
             "wikilocUrl": d.get("wikiloc", ""),
