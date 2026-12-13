@@ -48,6 +48,22 @@
   "startLng": -1.33423
  },
  {
+  "id": "pamplona-burguete-por-erro",
+  "name": "De Pamplona a Burguete por Erro",
+  "distKm": 48,
+  "denvM": 1326,
+  "timeMin": 245,
+  "timeStr": "4h 05m e-MTB",
+  "diff": "Media",
+  "tipo": "e-MTB",
+  "desc": "Ruta hasta Burguete subiendo de Alzuza hacia el alto de Beltzunegi. Pasando cerca de Errea se llega al alto de Erro. Al bajar hacia Erro intento coger un camino hacia Orondritz pero se ha cerrado con maleza. Opto por llegar a Esnotz por carretera. Antes de llegar a Lusarreta cojo una pista que conecta con la Eurovelo que viene de Burguete y que sigo hasta allí. No es una ruta difícil salvo la bajada hacia San Urbano pero tiene algunas rampas duras.",
+  "geojsonUrl": "tracks/pamplona-burguete-por-erro.geojson",
+  "gpxUrl": "tracks/pamplona-burguete-por-erro.gpx",
+  "wikilocUrl": "https://loc.wiki/t/266813190?wa=sc",
+  "startLat": 42.80992,
+  "startLng": -1.6395
+ },
+ {
   "id": "EspinalUretaLezestali",
   "name": "Espinal, Ureta y Cueva Lezestali desde Burguete",
   "distKm": 31,
@@ -96,6 +112,22 @@
   "startLng": -1.33397
  },
  {
+  "id": "sendero-de-la-calzada-romana-y-sendero-del-dolmen-de-mendiau",
+  "name": "Sendero de la Calzada Romana y Sendero del Dolmen de Mendiaundi",
+  "distKm": 33,
+  "denvM": 685,
+  "timeMin": 191,
+  "timeStr": "3h 11m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete que nos lleva a Lusarreta por pista para gozar el sendero de la Calzada Romana. Después subida por Antufa hacia Menditxuri y las Antostas para bajar el nuevo y divertido sendero que sale del Dolmen de Mendiaundi.",
+  "geojsonUrl": "tracks/sendero-de-la-calzada-romana-y-sendero-del-dolmen-de-mendiau.geojson",
+  "gpxUrl": "tracks/sendero-de-la-calzada-romana-y-sendero-del-dolmen-de-mendiau.gpx",
+  "wikilocUrl": "https://loc.wiki/t/277098347?wa=sc",
+  "startLat": 42.98904,
+  "startLng": -1.33385
+ },
+ {
   "id": "SenderoMendiaundiTresHayas",
   "name": "Sendero del Dolmen de Mendiaundi y vuelta por Tres Hayas",
   "distKm": 23,
@@ -112,6 +144,22 @@
   "startLng": -1.33303
  },
  {
+  "id": "sendero-lastur-sorogain",
+  "name": "Sendero Lastur en Sorogain",
+  "distKm": 28,
+  "denvM": 913,
+  "timeMin": 200,
+  "timeStr": "3h 20m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete hacia Sorogain con el objetivo de bajar el sendero Lastur.",
+  "geojsonUrl": "tracks/sendero-lastur-sorogain.geojson",
+  "gpxUrl": "tracks/sendero-lastur-sorogain.gpx",
+  "wikilocUrl": "https://loc.wiki/t/270782480?wa=sc",
+  "startLat": 42.98941,
+  "startLng": -1.3333
+ },
+ {
   "id": "Urkulu-eBike",
   "name": "Subida exigente a Urkulu",
   "distKm": 38,
@@ -126,6 +174,22 @@
   "wikilocUrl": "https://loc.wiki/t/279081532?wa=sc",
   "startLat": 42.99084,
   "startLng": -1.33475
+ },
+ {
+  "id": "vuelta-mendilatz",
+  "name": "Vuelta a Mendilatz",
+  "distKm": 37,
+  "denvM": 996,
+  "timeMin": 270,
+  "timeStr": "4h 30m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete hasta la Fábrica de Armas de Orbaizeta bajando por Arlagain, subiendo al collado de Azpegi para coger la GR12 y rodear Mendilatz volviendo a la Fábrica para regresar por la pista y la bajada de Txolus desde el collado de Nabala.",
+  "geojsonUrl": "tracks/vuelta-mendilatz.geojson",
+  "gpxUrl": "tracks/vuelta-mendilatz.gpx",
+  "wikilocUrl": "https://loc.wiki/t/269379700?wa=sc",
+  "startLat": 42.99018,
+  "startLng": -1.33314
  },
  {
   "id": "vuelta-al-urkulu-desde-burguete",
