@@ -160,6 +160,22 @@
   "startLng": -1.33382
  },
  {
+  "id": "puerto-de-ibaneta-collado-lepoeder-y-col-darnosteguy",
+  "name": "Puerto de Ibañeta, Collado Lepoeder y Col d'Arnostéguy",
+  "distKm": 32,
+  "denvM": 927,
+  "timeMin": 210,
+  "timeStr": "3h 30m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta hacia el Urkulu, que dejaremos a la izquierda en el Col d'Arnostéguy, subiendo al collado de Lepoeder por Ibañeta. Pasamos por la Fábrica de Armas de Orbaiceta y volvemos por la pista desviándonos para hacer el descenso final por Txolux. Divertidos descensos desde el Col d'Arnostéguy hacia Azpegi y el de Txolux.",
+  "geojsonUrl": "tracks/puerto-de-ibaneta-collado-lepoeder-y-col-darnosteguy.geojson",
+  "gpxUrl": "tracks/puerto-de-ibaneta-collado-lepoeder-y-col-darnosteguy.gpx",
+  "wikilocUrl": "https://loc.wiki/t/225666575?wa=sc",
+  "startLat": 42.99034,
+  "startLng": -1.33346
+ },
+ {
   "id": "senda-la-balseta-de-sorogain-subiendo-por-el-collado-lizartz",
   "name": "Senda La Balseta de Sorogain subiendo por el Collado Lizartzu",
   "distKm": 29,
