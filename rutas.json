@@ -160,6 +160,22 @@
   "startLng": -1.33382
  },
  {
+  "id": "senda-la-balseta-de-sorogain-subiendo-por-el-collado-lizartz",
+  "name": "Senda La Balseta de Sorogain subiendo por el Collado Lizartzu",
+  "distKm": 29,
+  "denvM": 904,
+  "timeMin": 180,
+  "timeStr": "3h 00m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete para disfrutar de la bajada del sendero La Balseta en Sorogain. Está vez subimos por una pista que pasa por el Collado Lizartzu. Subida dura pero el descenso merece la pena.",
+  "geojsonUrl": "tracks/senda-la-balseta-de-sorogain-subiendo-por-el-collado-lizartz.geojson",
+  "gpxUrl": "tracks/senda-la-balseta-de-sorogain-subiendo-por-el-collado-lizartz.gpx",
+  "wikilocUrl": "https://loc.wiki/t/226503761?wa=sc",
+  "startLat": 42.98933,
+  "startLng": -1.33409
+ },
+ {
   "id": "sendero-de-la-calzada-romana-y-sendero-del-dolmen-de-mendiau",
   "name": "Sendero de la Calzada Romana y Sendero del Dolmen de Mendiaundi",
   "distKm": 33,
