@@ -16,6 +16,22 @@
   "startLng": -1.33282
  },
  {
+  "id": "circular-sorogain-desde-burguete",
+  "name": "Circular Sorogain",
+  "distKm": 21,
+  "denvM": 743,
+  "timeMin": 125,
+  "timeStr": "2h 05m MTB",
+  "diff": "Fácil",
+  "tipo": "MTB",
+  "desc": "Ruta fácil que comienza y termina en Burguete. Salimos por el camino de Santiago haci Espinal y lo seguimos hasta casi llegar a Viscarret donde se coge el camino de Sorogain hasta el albergue. Pasado el albergue seguimos por una pista hacia el Este que nos llevará a las faldas del Mendiaundi. A partir de ahí descendemos hacia Espinal para conectar de nuevo con el camino de Santiago de vuelta a Burguete.",
+  "geojsonUrl": "tracks/circular-sorogain-desde-burguete.geojson",
+  "gpxUrl": "tracks/circular-sorogain-desde-burguete.gpx",
+  "wikilocUrl": "https://loc.wiki/t/29555475?wa=sc",
+  "startLat": 42.98904,
+  "startLng": -1.33594
+ },
+ {
   "id": "clasica-burguete-txangoa",
   "name": "Clásica de Txangoa desde burguete",
   "distKm": 26,
@@ -110,6 +126,22 @@
   "wikilocUrl": "https://loc.wiki/t/286597438?wa=sc",
   "startLat": 42.81099,
   "startLng": -1.63105
+ },
+ {
+  "id": "auritz-mezkiritz-lezestali",
+  "name": "Espinal, Mezkiritz y cueva Lezestali",
+  "distKm": 22,
+  "denvM": 535,
+  "timeMin": 160,
+  "timeStr": "2h 40m MTB",
+  "diff": "Fácil",
+  "tipo": "MTB",
+  "desc": "Ruta por el camino de Santiago hasta cerca de Mezkiritz al que se accede por la carretera. Se continúa hasta encontrarse con la pista a Lusarreta. Ahí hice un desvío para encontrar la Cueva Lezestali.",
+  "geojsonUrl": "tracks/auritz-mezkiritz-lezestali.geojson",
+  "gpxUrl": "tracks/auritz-mezkiritz-lezestali.gpx",
+  "wikilocUrl": "https://loc.wiki/t/27619469?wa=sc",
+  "startLat": 42.99123,
+  "startLng": -1.33468
  },
  {
   "id": "EspinalUretaLezestali",
