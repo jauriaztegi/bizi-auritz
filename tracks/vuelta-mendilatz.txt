@@ -2,5 +2,5 @@ nombre: Vuelta a Mendilatz
 dificultad: Media
 tipo: MTB
 wikiloc: https://loc.wiki/t/269379700?wa=sc
-tiempo: 4h 30m
+tiempo: 3h 30m
 descripcion: Ruta desde Burguete hasta la Fábrica de Armas de Orbaizeta bajando por Arlagain, subiendo al collado de Azpegi para coger la GR12 y rodear Mendilatz volviendo a la Fábrica para regresar por la pista y la bajada de Txolus desde el collado de Nabala.
