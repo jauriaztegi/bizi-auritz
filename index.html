@@ -204,19 +204,21 @@
   }
 
   .modal-close {
-    position: absolute;
-    top: 15px;
-    right: 15px;
+    position: sticky;
+    top: 4px;
+    z-index: 10;
+    display: flex;
+    margin: 0 0 -36px auto;   /* a la derecha y sin ocupar alto */
+    box-shadow: 0 1px 5px rgba(0,0,0,0.25);
     background: #e2e8f0;
     border: none;
-    width: 32px;
-    height: 32px;
+    width: 36px;
+    height: 36px;
     border-radius: 50%;
     font-size: 1.2rem;
     font-weight: bold;
     color: #475569;
     cursor: pointer;
-    display: flex;
     align-items: center;
     justify-content: center;
   }
@@ -363,7 +365,7 @@
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal-content">
     <button class="modal-close" onclick="closeModal()">&times;</button>
-    <h2 id="modalTitle" style="margin-top:0; color:#0f172a;"></h2>
+    <h2 id="modalTitle" style="margin-top:0; padding-right:44px; color:#0f172a;"></h2>
     <div id="modalBadges" style="margin-bottom: 10px;"></div>
     <div class="metrics" id="modalMetrics"></div>
     <div class="author" id="modalAuthor"></div>
@@ -753,6 +755,10 @@ function renderRoutes(data) {
       }
     }, 200);
   }
+
+  document.getElementById('modalOverlay').addEventListener('click', e => {
+    if (e.target.id === 'modalOverlay') closeModal();
+  });
 
   function closeModal() {
     document.getElementById('modalOverlay').classList.remove('active');
