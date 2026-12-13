@@ -74,6 +74,9 @@
   }
 
   /* LISTADO DE RUTAS */
+  .author { font-size: 0.82rem; color: #64748b; margin: 2px 0 8px; }
+  .author:empty { display: none; }
+
   .profile-box { margin: 10px 0 4px; }
   .profile-box svg { width: 100%; height: auto; display: block; touch-action: pan-y; cursor: crosshair; }
   .profile-tip { font-size: 0.85rem; color: #334155; min-height: 1.3em; margin-top: 4px; }
@@ -352,6 +355,7 @@
     <h2 id="modalTitle" style="margin-top:0; color:#0f172a;"></h2>
     <div id="modalBadges" style="margin-bottom: 10px;"></div>
     <div class="metrics" id="modalMetrics"></div>
+    <div class="author" id="modalAuthor"></div>
     <p id="modalDesc" style="color:#334155; line-height:1.5; font-size:0.95rem;"></p>
     
     <!-- Mapa individual para visualizar la ruta -->
@@ -559,12 +563,17 @@ function renderRoutes(data) {
         <span>⛰️ +${r.denvM} m</span>
         <span>⏱️ ${r.timeStr}</span>
       </div>
+      ${r.autor ? `<div class="author">✍️ ${esc(r.autor)}</div>` : ''}
       <button class="btn-detail">Ver ficha y track</button>
     `;
     list.appendChild(card);
   });
 }
 
+
+  function esc(t) {   // evita que un texto con < o & rompa la página
+    return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
 
   // PERFIL:INICIO
   function distKm(a, b) {   // a y b = [lon, lat]
@@ -639,7 +648,7 @@ function renderRoutes(data) {
     const P = buildProfile(coords);
     if (!P) return;   // sin altitud en el track: no se muestra perfil
     const box = document.getElementById('modalProfile');
-    box.innerHTML = P.svg + '<div class="profile-tip" id="profTip">Perfil de altitud (m) · distancia (km). Pasa el dedo o el ratón por encima.</div>';
+    box.innerHTML = P.svg + '<div class="profile-tip" id="profTip">Toca el perfil para ver altura y pendiente</div>';
     const svg = box.querySelector('svg');
     const cursor = svg.querySelector('#profCursor'), dot = svg.querySelector('#profDot');
     const tip = document.getElementById('profTip');
@@ -676,6 +685,7 @@ function renderRoutes(data) {
       <span>⛰️ +${r.denvM} m</span>
       <span>⏱️ ${r.timeStr}</span>
     `;
+    document.getElementById('modalAuthor').textContent = r.autor ? '✍️ ' + r.autor : '';
     document.getElementById('modalDesc').innerText = r.desc;
 
     const wl = document.getElementById('modalWikiloc');
