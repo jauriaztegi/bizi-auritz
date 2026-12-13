@@ -144,6 +144,22 @@
   "startLng": -1.33397
  },
  {
+  "id": "puerto-de-ibaneta-y-col-lindus",
+  "name": "Puerto de Ibañeta y Col Lindus",
+  "distKm": 25,
+  "denvM": 652,
+  "timeMin": 140,
+  "timeStr": "2h 20m MTB",
+  "diff": "Fácil",
+  "tipo": "MTB",
+  "desc": "Ruta variada y fácil que combina pistas y senderos por un entorno maravilloso. Ruta para disfrutar.",
+  "geojsonUrl": "tracks/puerto-de-ibaneta-y-col-lindus.geojson",
+  "gpxUrl": "tracks/puerto-de-ibaneta-y-col-lindus.gpx",
+  "wikilocUrl": "https://loc.wiki/t/228452151?wa=sc",
+  "startLat": 42.98903,
+  "startLng": -1.33382
+ },
+ {
   "id": "sendero-de-la-calzada-romana-y-sendero-del-dolmen-de-mendiau",
   "name": "Sendero de la Calzada Romana y Sendero del Dolmen de Mendiaundi",
   "distKm": 33,
