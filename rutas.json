@@ -128,6 +128,22 @@
   "startLng": -1.33285
  },
  {
+  "id": "clasica-burguete-txangoa",
+  "name": "Vuelta clásica de Txangoa desde burguete",
+  "distKm": 26,
+  "denvM": 923,
+  "timeMin": 180,
+  "timeStr": "3h 00m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete hasta la Fábrica de Armas de Orbaiceta bajando por la fantastica senda de Arlagain, ya solo por esta bajada merece la pena. Desde la fábrica por carretera hacia el collado de Azpegi llegaremos a la pista que nos llevará por el bello valle de Txangoa. Este valle según he conocido recientemente tiene un pasado minero y además la particularidad de que pertenece en su propiedad y administración histórica al Valle de Erro, aunque geográficamente forma un enclave situado dentro del término municipal de Orbaitzeta, en el valle de Aezkoa. Tras la larga subida que no entraña dificultad excepto en el fuerte desnivel de alguno de sus tramos se llega al colllado de Izandorre donde hay un refugio para el Camino de Santiago. El resto de la ruta es siguiendo el camino de Santiago bajando desde el collado de Lepoeder por un descenso que comienza complicado pero que luego se convierte en algo divertidísimo.",
+  "geojsonUrl": "tracks/clasica-burguete-txangoa.geojson",
+  "gpxUrl": "tracks/clasica-burguete-txangoa.gpx",
+  "wikilocUrl": "https://loc.wiki/t/281331695?wa=sc",
+  "startLat": 42.99791,
+  "startLng": -1.30894
+ },
+ {
   "id": "VueltaUrkuluPistera-eBike",
   "name": "Vuelta pistera al Urkulu desde Burguete",
   "distKm": 49,
