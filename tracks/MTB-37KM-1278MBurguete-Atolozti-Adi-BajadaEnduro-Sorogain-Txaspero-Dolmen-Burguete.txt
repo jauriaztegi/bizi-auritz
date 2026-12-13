@@ -1,5 +1,6 @@
 nombre: Sorogain por el collado de Xaxperro, subida hacia el Adi y sendero Balseta
 dificultad: dificil
+autor: Manex
 tipo: MTB
 wikiloc:
 tiempo: 4h 05m
