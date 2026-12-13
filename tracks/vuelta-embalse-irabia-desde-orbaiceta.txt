@@ -1,0 +1,6 @@
+nombre: Vuelta al embalse de Irabia desde Orbaizeta
+dificultad: Dificil
+tipo: e-MTB
+wikiloc: https://loc.wiki/t/182978649?wa=sc
+tiempo: 2h 25m
+descripcion: El principio de la ruta desde Orbaizeta no se grabó. Una vuelta impresionante aunque el día que la hicimos nos cayó una tromba. Recomendaría hacerla en sentido inverso para disfrutarla más.

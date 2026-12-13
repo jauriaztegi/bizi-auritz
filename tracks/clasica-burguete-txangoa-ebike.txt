@@ -1,0 +1,8 @@
+nombre: Clásica Txangoa pero en e-Bike
+dificultad: Dificil
+tipo: e-MTB
+wikiloc: https://loc.wiki/t/180583928?wa=sc
+tiempo: 3h 00m
+descripcion: Preciosa ruta sencilla aunque la subida hasta Izandorre se hace larga.
+Es una ruta perfecta para días calurosos porque recorre preciosos hayedos, en la fabrica de armas, que bien merece una visita, podremos refrescarnos en la fuente. La única zona soleada es la de Izandorre y el collado de Lepoeder.
+La bajada desde Lepoeder por el camino de Santiago es muy empinada y la zona mas complicada del camino. Se puede evitar bajando por la otra variante del Camino (coincide con la GR) hacia el puerto de Ibañeta.
