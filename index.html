@@ -74,6 +74,10 @@
   }
 
   /* LISTADO DE RUTAS */
+  .profile-box { margin: 10px 0 4px; }
+  .profile-box svg { width: 100%; height: auto; display: block; touch-action: pan-y; cursor: crosshair; }
+  .profile-tip { font-size: 0.85rem; color: #334155; min-height: 1.3em; margin-top: 4px; }
+
   .info-note {
     margin: 10px 12px 0;
     background: #f1f5f9;
@@ -352,6 +356,7 @@
     
     <!-- Mapa individual para visualizar la ruta -->
     <div id="modalMap"></div>
+    <div id="modalProfile" class="profile-box"></div>
 
     <div class="modal-links">
       <a id="modalWikiloc" href="#" target="_blank" class="btn-link btn-wikiloc">🔗 Ver ruta en Wikiloc</a>
@@ -560,10 +565,109 @@ function renderRoutes(data) {
   });
 }
 
+
+  // PERFIL:INICIO
+  function distKm(a, b) {   // a y b = [lon, lat]
+    const R = 6371, rad = Math.PI / 180;
+    const dLat = (b[1] - a[1]) * rad, dLon = (b[0] - a[0]) * rad;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+
+  function coordsOf(geo) {
+    let coords = [];
+    (geo.features ? geo.features : [geo]).forEach(f => {
+      const g = f.geometry || f;
+      if (g.type === 'LineString') coords = coords.concat(g.coordinates);
+      else if (g.type === 'MultiLineString') g.coordinates.forEach(c => { coords = coords.concat(c); });
+    });
+    return coords;
+  }
+
+  // Devuelve null si el track no lleva altitud
+  function buildProfile(coords) {
+    if (coords.length < 2 || coords.some(c => c.length < 3)) return null;
+    const d = [0];
+    for (let i = 1; i < coords.length; i++) d.push(d[i - 1] + distKm(coords[i - 1], coords[i]));
+    const e = coords.map(c => c[2]);
+    const total = d[d.length - 1];
+    const minE = Math.floor(Math.min(...e) / 10) * 10, maxE = Math.ceil(Math.max(...e) / 10) * 10 || minE + 10;
+    const W = 600, H = 150, pl = 40, pr = 8, pt = 8, pb = 22;
+    const x = km => pl + (km / total) * (W - pl - pr);
+    const y = m => pt + ((maxE - m) / ((maxE - minE) || 1)) * (H - pt - pb);
+    const line = coords.map((c, i) => `${x(d[i]).toFixed(1)},${y(e[i]).toFixed(1)}`).join(' ');
+    const area = `${x(0)},${H - pb} ${line} ${x(total).toFixed(1)},${H - pb}`;
+    const step = total < 15 ? 2 : total < 40 ? 5 : 10;
+    let xt = '';
+    for (let k = 0; k <= total; k += step)
+      xt += `<text x="${x(k).toFixed(1)}" y="${H - 6}" font-size="10" fill="#64748b" text-anchor="middle">${k}</text>`;
+    const mid = Math.round((minE + maxE) / 2);
+    const yt = [minE, mid, maxE].map(m =>
+      `<line x1="${pl}" x2="${W - pr}" y1="${y(m).toFixed(1)}" y2="${y(m).toFixed(1)}" stroke="#e2e8f0"/>` +
+      `<text x="${pl - 4}" y="${(y(m) + 3).toFixed(1)}" font-size="10" fill="#64748b" text-anchor="end">${m}</text>`).join('');
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Perfil de altitud">
+      ${yt}${xt}
+      <polygon points="${area}" fill="#bae6fd" opacity="0.8"/>
+      <polyline points="${line}" fill="none" stroke="#0284c7" stroke-width="2"/>
+      <line id="profCursor" y1="${pt}" y2="${H - pb}" stroke="#ef4444" stroke-width="1.5" style="display:none"/>
+      <circle id="profDot" r="4" fill="#ef4444" style="display:none"/>
+    </svg>`;
+    return { svg, d, e, total, x, y, W, pl, pr };
+  }
+
+  // Pendiente (%) en el punto i, calculada en una ventana de ±200 m
+  function slopeAt(P, i) {
+    let a = i, b = i;
+    while (a > 0 && P.d[i] - P.d[a] < 0.2) a--;
+    while (b < P.d.length - 1 && P.d[b] - P.d[i] < 0.2) b++;
+    const run = (P.d[b] - P.d[a]) * 1000;
+    return run > 0 ? ((P.e[b] - P.e[a]) / run) * 100 : 0;
+  }
+  // PERFIL:FIN
+
+  let profileMarker = null;
+
+  function clearProfile() {
+    document.getElementById('modalProfile').innerHTML = '';
+    if (profileMarker && modalMap) { modalMap.removeLayer(profileMarker); }
+    profileMarker = null;
+  }
+
+  function renderProfile(geo) {
+    clearProfile();
+    const coords = coordsOf(geo);
+    const P = buildProfile(coords);
+    if (!P) return;   // sin altitud en el track: no se muestra perfil
+    const box = document.getElementById('modalProfile');
+    box.innerHTML = P.svg + '<div class="profile-tip" id="profTip">Perfil de altitud (m) · distancia (km). Pasa el dedo o el ratón por encima.</div>';
+    const svg = box.querySelector('svg');
+    const cursor = svg.querySelector('#profCursor'), dot = svg.querySelector('#profDot');
+    const tip = document.getElementById('profTip');
+    const fmt = n => n.toFixed(1).replace('.', ',');
+
+    function move(ev) {
+      const r = svg.getBoundingClientRect();
+      const vx = ((ev.clientX - r.left) / r.width) * P.W;
+      const km = Math.min(P.total, Math.max(0, ((vx - P.pl) / (P.W - P.pl - P.pr)) * P.total));
+      let lo = 0, hi = P.d.length - 1;
+      while (lo < hi) { const m = (lo + hi) >> 1; if (P.d[m] < km) lo = m + 1; else hi = m; }
+      const i = lo, px = P.x(P.d[i]);
+      cursor.setAttribute('x1', px); cursor.setAttribute('x2', px); cursor.style.display = '';
+      dot.setAttribute('cx', px); dot.setAttribute('cy', P.y(P.e[i])); dot.style.display = '';
+      tip.textContent = `📏 km ${fmt(P.d[i])} · ⛰️ ${Math.round(P.e[i])} m · pendiente ${fmt(slopeAt(P, i))} %`;
+      const ll = [coords[i][1], coords[i][0]];
+      if (!profileMarker) profileMarker = L.circleMarker(ll, { radius: 7, color: '#fff', weight: 2, fillColor: '#ef4444', fillOpacity: 1 }).addTo(modalMap);
+      else profileMarker.setLatLng(ll);
+    }
+    svg.addEventListener('pointermove', move);
+    svg.addEventListener('pointerdown', move);
+  }
+
   function openModal(id) {
     const r = routes.find(item => item.id === id);
     if (!r) return;
 
+    clearProfile();
     document.getElementById('modalTitle').innerText = r.name;
     const diffClass = r.diff.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     document.getElementById('modalBadges').innerHTML = `<span class="badge ${diffClass}">${r.diff}</span>`;
@@ -614,6 +718,7 @@ function renderRoutes(data) {
 
             // Centrar mapa automáticamente sobre el trazado
             modalMap.fitBounds(currentGpxLayer.getBounds());
+            renderProfile(geojsonData);
           })
           .catch(err => {
             console.error(err);
