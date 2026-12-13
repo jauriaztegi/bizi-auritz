@@ -32,6 +32,22 @@
   "startLng": -1.30894
  },
  {
+  "id": "collado-atalozti-y-collado-aldaparri",
+  "name": "Collado de Nabala, Collado Atalozti y Collado Aldaparri",
+  "distKm": 20,
+  "denvM": 552,
+  "timeMin": 125,
+  "timeStr": "2h 05m MTB",
+  "diff": "Fácil",
+  "tipo": "MTB",
+  "desc": "Ruta fácil y disfrutona, nada exigente, variada y divertida en algunos tramos.",
+  "geojsonUrl": "tracks/collado-atalozti-y-collado-aldaparri.geojson",
+  "gpxUrl": "tracks/collado-atalozti-y-collado-aldaparri.gpx",
+  "wikilocUrl": "https://loc.wiki/t/228612392?wa=sc",
+  "startLat": 42.98903,
+  "startLng": -1.33413
+ },
+ {
   "id": "Corona",
   "name": "Corona desde Burguete volviendo por Lusarreta",
   "distKm": 36,
