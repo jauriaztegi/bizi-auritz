@@ -1,0 +1,6 @@
+nombre: Sendero de la Calzada Romana y Sendero del Dolmen de Mendiaundi
+dificultad: Media
+tipo: MTB
+wikiloc: https://loc.wiki/t/277098347?wa=sc
+tiempo: 3h 11m
+descripcion: Ruta desde Burguete que nos lleva a Lusarreta por pista para gozar el sendero de la Calzada Romana. Después subida por Antufa hacia Menditxuri y las Antostas para bajar el nuevo y divertido sendero que sale del Dolmen de Mendiaundi.

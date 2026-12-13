@@ -1,0 +1,6 @@
+nombre: Sendero Lastur en Sorogain
+dificultad: Dificil
+tipo: MTB
+wikiloc: https://loc.wiki/t/270782480?wa=sc
+tiempo: 3h 20m
+descripcion: Ruta desde Burguete hacia Sorogain con el objetivo de bajar el sendero Lastur.
