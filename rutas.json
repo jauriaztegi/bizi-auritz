@@ -32,6 +32,22 @@
   "startLng": -1.33423
  },
  {
+  "id": "vuelta-al-urkulu-desde-burguete",
+  "name": "Corona desde Burguete volviendo por Lusarreta",
+  "distKm": 42,
+  "denvM": 1330,
+  "timeMin": 200,
+  "timeStr": "3h 20m MTB",
+  "diff": "Media",
+  "tipo": "MTB",
+  "desc": "Ruta desde Burguete subiendo hacia Corona desde Garralda. La bajada se hace hasta Arrieta y por carretera, pasando por Lusarreta, se coge la Senda de la Calzada Romana hasta el Camping de Espinal.",
+  "geojsonUrl": "tracks/vuelta-al-urkulu-desde-burguete.geojson",
+  "gpxUrl": "tracks/vuelta-al-urkulu-desde-burguete.gpx",
+  "wikilocUrl": "https://loc.wiki/t/281583168?wa=sc",
+  "startLat": 42.98999,
+  "startLng": -1.33285
+ },
+ {
   "id": "EspinalUretaLezestali",
   "name": "Espinal, Ureta y Cueva Lezestali desde Burguete",
   "distKm": 31,
