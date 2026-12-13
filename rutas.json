@@ -32,6 +32,22 @@
   "startLng": -1.30894
  },
  {
+  "id": "clasica-burguete-txangoa-ebike",
+  "name": "Clásica Txangoa pero en e-Bike",
+  "distKm": 30,
+  "denvM": 1048,
+  "timeMin": 180,
+  "timeStr": "3h 00m e-MTB",
+  "diff": "Media",
+  "tipo": "e-MTB",
+  "desc": "Preciosa ruta sencilla aunque la subida hasta Izandorre se hace larga. Es una ruta perfecta para días calurosos porque recorre preciosos hayedos, en la fabrica de armas, que bien merece una visita, podremos refrescarnos en la fuente. La única zona soleada es la de Izandorre y el collado de Lepoeder. La bajada desde Lepoeder por el camino de Santiago es muy empinada y la zona mas complicada del camino. Se puede evitar bajando por la otra variante del Camino (coincide con la GR) hacia el puerto de Ibañeta.",
+  "geojsonUrl": "tracks/clasica-burguete-txangoa-ebike.geojson",
+  "gpxUrl": "tracks/clasica-burguete-txangoa-ebike.gpx",
+  "wikilocUrl": "https://loc.wiki/t/180583928?wa=sc",
+  "startLat": 42.99062,
+  "startLng": -1.33476
+ },
+ {
   "id": "collado-atalozti-y-collado-aldaparri",
   "name": "Collado de Nabala, Collado Atalozti y Collado Aldaparri",
   "distKm": 20,
@@ -142,6 +158,22 @@
   "wikilocUrl": "https://loc.wiki/t/230576176?wa=sc",
   "startLat": 42.98905,
   "startLng": -1.33397
+ },
+ {
+  "id": "lusarreta-esnotz-erro-zilbeti-y-sorogain-desde-auritz",
+  "name": "Lusarreta, Esnotz, Erro, Zilbeti y Sorogain",
+  "distKm": 45,
+  "denvM": 1224,
+  "timeMin": 230,
+  "timeStr": "3h 50m e-MTB",
+  "diff": "Media",
+  "tipo": "e-MTB",
+  "desc": "Preciosa ruta pistera salvo el ultimo tramo por la falda del Mendiaundi que se puede evitar bajando hacia Espinal.",
+  "geojsonUrl": "tracks/lusarreta-esnotz-erro-zilbeti-y-sorogain-desde-auritz.geojson",
+  "gpxUrl": "tracks/lusarreta-esnotz-erro-zilbeti-y-sorogain-desde-auritz.gpx",
+  "wikilocUrl": "https://loc.wiki/t/181410611?wa=sc",
+  "startLat": 42.99061,
+  "startLng": -1.33463
  },
  {
   "id": "puerto-de-ibaneta-y-col-lindus",
@@ -256,6 +288,22 @@
   "startLng": -1.33475
  },
  {
+  "id": "urepel-por-sorogain-y-vuelta-por-lindus-desde-auritz",
+  "name": "Urepel por Sorogain y vuelta por Lindus",
+  "distKm": 42,
+  "denvM": 1112,
+  "timeMin": 150,
+  "timeStr": "2h 30m e-MTB",
+  "diff": "Fácil",
+  "tipo": "e-MTB",
+  "desc": "Ruta sencilla aunque con una subida exigente perfecta para evitar el barro ya que casi todo es por pista asfaltada. La bajada desde Sorogain a Urepel es una gozada y Urepel un pueblo perdido muy curioso.",
+  "geojsonUrl": "tracks/urepel-por-sorogain-y-vuelta-por-lindus-desde-auritz.geojson",
+  "gpxUrl": "tracks/urepel-por-sorogain-y-vuelta-por-lindus-desde-auritz.gpx",
+  "wikilocUrl": "https://loc.wiki/t/181229034?wa=sc",
+  "startLat": 42.99053,
+  "startLng": -1.33466
+ },
+ {
   "id": "vuelta-mendilatz",
   "name": "Vuelta a Mendilatz",
   "distKm": 37,
@@ -270,6 +318,22 @@
   "wikilocUrl": "https://loc.wiki/t/230576176?wa=sc",
   "startLat": 42.99018,
   "startLng": -1.33314
+ },
+ {
+  "id": "vuelta-embalse-irabia-desde-orbaiceta",
+  "name": "Vuelta al embalse de Irabia desde Orbaizeta",
+  "distKm": 37,
+  "denvM": 901,
+  "timeMin": 145,
+  "timeStr": "2h 25m e-MTB",
+  "diff": "Media",
+  "tipo": "e-MTB",
+  "desc": "El principio de la ruta desde Orbaizeta no se grabó. Una vuelta impresionante aunque el día que la hicimos nos cayó una tromba. Recomendaría hacerla en sentido inverso para disfrutarla más.",
+  "geojsonUrl": "tracks/vuelta-embalse-irabia-desde-orbaiceta.geojson",
+  "gpxUrl": "tracks/vuelta-embalse-irabia-desde-orbaiceta.gpx",
+  "wikilocUrl": "https://loc.wiki/t/182978649?wa=sc",
+  "startLat": 42.98429,
+  "startLng": -1.22306
  },
  {
   "id": "vuelta-al-urkulu-desde-burguete",
