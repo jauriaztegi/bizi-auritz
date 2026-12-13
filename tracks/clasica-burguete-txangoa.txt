@@ -1,4 +1,4 @@
-nombre: Vuelta clásica de Txangoa desde burguete
+nombre: Clásica de Txangoa desde burguete
 dificultad: Dificil
 tipo: MTB
 wikiloc: https://loc.wiki/t/281331695?wa=sc
