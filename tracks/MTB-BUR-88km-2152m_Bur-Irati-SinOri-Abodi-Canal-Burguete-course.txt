@@ -1,5 +1,6 @@
 nombre: Vuelta al embalse de Irabia mas recorrido por la sierra de Abodi
 dificultad: Dificil
+autor: Manex
 tipo: MTB
 wikiloc:
 tiempo: 10h 30m
