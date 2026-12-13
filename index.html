@@ -359,17 +359,50 @@
 
   function initMainMap() {
     mainMap = L.map('map').setView([42.989, -1.334], 11);
+    mainMap.on('click', onMapClick);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       attribution: '© OpenStreetMap'
     }).addTo(mainMap);
   }
 
-  let selectedId = null;
+  let selectedIds = [];
+  let visibleTracks = {};   // id de ruta -> tramos dibujados en el mapa (para detectar qué rutas pasan por donde pulsas)
 
   // Los desplegables llaman a esta: al cambiar un filtro se quita la selección
+  // Tramos (listas de puntos) de una capa GeoJSON
+  function segmentsOf(layer) {
+    const out = [];
+    layer.eachLayer(l => {
+      if (!l.getLatLngs) return;
+      const ll = l.getLatLngs();
+      (Array.isArray(ll[0]) ? ll : [ll]).forEach(seg => out.push(seg));
+    });
+    return out;
+  }
+
+  // Al pulsar el mapa: selecciona TODAS las rutas que pasan cerca del punto pulsado
+  function onMapClick(e) {
+    const click = mainMap.latLngToLayerPoint(e.latlng);
+    const TOL = 14; // píxeles
+    const hits = [];
+    for (const id in visibleTracks) {
+      const found = visibleTracks[id].some(seg => {
+        for (let i = 0; i < seg.length - 1; i++) {
+          const a = mainMap.latLngToLayerPoint(seg[i]);
+          const b = mainMap.latLngToLayerPoint(seg[i + 1]);
+          if (L.LineUtil.pointToSegmentDistance(click, a, b) <= TOL) return true;
+        }
+        return false;
+      });
+      if (found) hits.push(id);
+    }
+    if (hits.length) selectRoutes(hits);
+    else if (selectedIds.length) clearSelection();
+  }
+
   function filterRoutes() {
-    selectedId = null;
+    selectedIds = [];
     applyFilters();
   }
 
@@ -380,14 +413,14 @@
   }
 
   // Al pulsar un track en el mapa, la lista muestra solo esa ruta
-  function selectRoute(id) {
-    selectedId = id;
+  function selectRoutes(ids) {
+    selectedIds = ids;
     applyFilters();
     document.getElementById('routeList').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function clearSelection() {
-    selectedId = null;
+    selectedIds = [];
     applyFilters();
   }
 
@@ -402,7 +435,7 @@
     const time = document.getElementById('timeFilter').value;
 
     const filtered = routes.filter(r => {
-      if (selectedId && r.id !== selectedId) return false;
+      if (selectedIds.length && !selectedIds.includes(r.id)) return false;
       if (tipo !== 'all' && r.tipo !== tipo) return false;
       if (diff !== 'all' && r.diff !== diff) return false;
 
@@ -428,10 +461,12 @@ function renderRoutes(data) {
   const list = document.getElementById('routeList');
   list.innerHTML = '';
 
-  if (selectedId) {
+  visibleTracks = {};
+
+  if (selectedIds.length) {
     const bar = document.createElement('div');
     bar.className = 'selected-bar';
-    bar.innerHTML = `<span>Ruta seleccionada en el mapa</span><button onclick="clearSelection()">Mostrar todas</button>`;
+    bar.innerHTML = `<span>${selectedIds.length > 1 ? selectedIds.length + ' rutas pasan por aquí' : 'Ruta seleccionada en el mapa'}</span><button onclick="clearSelection()">Mostrar todas</button>`;
     list.appendChild(bar);
   }
 
@@ -471,7 +506,7 @@ function renderRoutes(data) {
           const hitLayer = L.geoJSON(geojsonData, {
             style: { color: '#0284c7', weight: 18, opacity: 0 }
           }).addTo(mainMap);
-          hitLayer.on('click', () => selectRoute(r.id));
+          visibleTracks[r.id] = segmentsOf(trackLayer);
           mainMarkers.push(hitLayer);
 
           // Guardar capa para limpiarla cuando se apliquen filtros
