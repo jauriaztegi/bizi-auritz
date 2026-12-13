@@ -1,6 +1,7 @@
 nombre: Corona desde Burguete volviendo por Lusarreta
 dificultad: Media
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/281583168?wa=sc
 tiempo: 3h 20m
 descripcion: Ruta desde Burguete subiendo hacia Corona desde Garralda. La bajada se hace hasta Arrieta y por carretera, pasando por Lusarreta, se coge la Senda de la Calzada Romana hasta el Camping de Espinal.

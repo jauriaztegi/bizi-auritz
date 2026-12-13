@@ -1,6 +1,7 @@
 nombre: Clásica de Txangoa desde burguete
 dificultad: Dificil
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/281331695?wa=sc
 tiempo: 3h
 descripcion: Ruta desde Burguete hasta la Fábrica de Armas de Orbaiceta bajando por la fantastica senda de Arlagain, ya solo por esta bajada merece la pena. Desde la fábrica por carretera hacia el collado de Azpegi llegaremos a la pista que nos llevará por el bello valle de Txangoa.

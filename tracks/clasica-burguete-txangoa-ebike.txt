@@ -1,6 +1,7 @@
 nombre: Clásica Txangoa pero en e-Bike
 dificultad: Dificil
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/180583928?wa=sc
 tiempo: 3h 00m
 descripcion: Preciosa ruta sencilla aunque la subida hasta Izandorre se hace larga.

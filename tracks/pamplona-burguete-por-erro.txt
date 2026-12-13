@@ -1,6 +1,7 @@
 nombre: De Pamplona a Burguete por Erro
 dificultad: Media
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/266813190?wa=sc
 tiempo: 4h 05m
 descripcion: Ruta hasta Burguete subiendo de Alzuza hacia el alto de Beltzunegi. Pasando cerca de Errea se llega al alto de Erro. Al bajar hacia Erro intento coger un camino hacia Orondritz pero se ha cerrado con maleza. Opto por llegar a Esnotz por carretera.

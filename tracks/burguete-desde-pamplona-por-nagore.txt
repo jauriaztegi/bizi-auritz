@@ -1,6 +1,7 @@
 nombre: De Pamplona a Burguete por Nagore
 dificultad: Moderado
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/286597438?wa=sc
 tiempo: 4h 20m
 descripcion: Ruta hasta Burguete siguiendo en gran parte por el recorrido de la Eurovelo aunque sin llegar a Aoiz. Es una ruta fácil aunque tiene algunas rampas pronunciadas principalmente entre Urdiroz y Lusarreta.

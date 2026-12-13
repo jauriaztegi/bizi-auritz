@@ -1,6 +1,7 @@
 nombre: Senda La Balseta de Sorogain subiendo por el Collado Lizartzu
 dificultad: Media
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/226503761?wa=sc
 tiempo: 3h 00m
 descripcion: Ruta desde Burguete para disfrutar de la bajada del sendero La Balseta en Sorogain. Está vez subimos por una pista que pasa por el Collado Lizartzu. Subida dura pero el descenso merece la pena.

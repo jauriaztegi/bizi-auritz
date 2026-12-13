@@ -1,6 +1,7 @@
 nombre: Sendero del Dolmen de Mendiaundi y vuelta por Tres Hayas
 dificultad: Fácil
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/278435093?wa=sc
 tiempo: 2h 38m
 descripcion: Precioso recorrido por los bosques de hayedos en la zona de Xuringua e Irupagoeta . Pistas buenas con algún tramo algo más técnico y divertido de bajada.

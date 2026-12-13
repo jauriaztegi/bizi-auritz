@@ -1,6 +1,7 @@
 nombre: Vuelta al Urkulu con doble bajada desde Arnoztegi
 dificultad: Dificil
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/299340395?wa=sc
 tiempo: 3h 20m
 descripcion: Ruta desde Burguete hasta el Col d'Arnostéguy desde donde hacemos un primer descenso hacia el lado de Azpegi. Damos la vuelta por asfalto al Urkulu para volver a bajar hacia Azpegi pero está vez para regresar hacia Burguete por la Fábrica de Armas de Orbaizeta.

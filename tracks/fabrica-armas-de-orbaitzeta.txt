@@ -1,6 +1,7 @@
 nombre: Fabrica Armas de Orbaitzeta
 dificultad: Facil
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/280084439?wa=sc
 tiempo: 2h 20m
 descripcion: Ruta sencilla entre Burguete y la Fábrica de Armas de Orbaiceta, la ida bajando por la divertida senda de Arlagain la vuelta por la pista que está marcada como Eurovelo 3. Del Collado de Nabala vamos a la bajada por Oyarburu que hoy no disfrutamos mucho por cruzarnos con mucho paseante.

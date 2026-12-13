@@ -1,6 +1,7 @@
 nombre: Vuelta a Mendilatz
 dificultad: Media
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/230576176?wa=sc
 tiempo: 3h 30m
 descripcion: Ruta por el fantástico descenso de Argalain hasta la Fábrica. Después por la pista asfaltada pasamos por el Collado de Azpegi para conectar con la GR12 y dirigirnos a Arrazola.

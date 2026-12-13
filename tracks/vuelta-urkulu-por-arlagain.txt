@@ -1,6 +1,7 @@
 nombre: Vuelta al Urkulu por Arlagain desde Burguete
 dificultad: Dificil
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/183033341?wa=sc
 tiempo: 3h 00m
 descripcion: Preciosa ruta que parte de Burguete dirección a la antigua Fabrica de Armas de Orbaizeta, que bien merece una visita, donde podremos refrescarnos en su fuente.

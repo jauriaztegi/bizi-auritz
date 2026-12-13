@@ -1,6 +1,7 @@
 nombre: Vuelta pistera al Urkulu desde Burguete
 dificultad: Fácil
 tipo: e-MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/213978771?wa=sc
 tiempo: 4h 00m
 descripcion: Ruta desde Burguete perfecta para días de barro ya que es toda por pistas y asfalto. A pesar de eso es una ruta muy bonita con unas vistas fantásticas sobre todo en la zona de Azpegi.

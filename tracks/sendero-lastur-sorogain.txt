@@ -1,6 +1,7 @@
 nombre: Sendero Lastur en Sorogain
 dificultad: Dificil
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/229350511?wa=sc
 tiempo: 3h 00m
 descripcion: Accedemos a los senderos Lastur y la Balseta, está vez bajamos el Lastur,desde Burguete por la pista de Sorogain.

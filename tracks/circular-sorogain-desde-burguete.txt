@@ -1,6 +1,7 @@
 nombre: Circular Sorogain
 dificultad: Facil
 tipo: MTB
+autor: Juan Pablo
 wikiloc: https://loc.wiki/t/29555475?wa=sc
 tiempo: 2h 05m
 descripcion: Ruta fácil que comienza y termina en Burguete. Salimos por el camino de Santiago haci Espinal y lo seguimos hasta casi llegar a Viscarret donde se coge el camino de Sorogain hasta el albergue. Pasado el albergue seguimos por una pista hacia el Este que nos llevará a las faldas del Mendiaundi. A partir de ahí descendemos hacia Espinal para conectar de nuevo con el camino de Santiago de vuelta a Burguete.
