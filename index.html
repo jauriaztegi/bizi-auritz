@@ -311,102 +311,16 @@
 
 <!-- Leaflet JS & GPX Plugin -->
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/1.7.0/gpx.min.js"></script>
 
 <script>
-  // DATOS DE LAS RUTAS
-  const routes = [
-    { 
-      id: 1,
-      name: "Sendero del Dolmen de Mendiaundi y vuelta por Tres Hayas", 
-      distKm: 23, 
-      denvM: 635, 
-      timeMin: 158, // en minutos
-      timeStr: "2h 38m BTT",
-      diff: "Fácil", 
-      desc: "Precioso recorrido por los bosques de hayedos en la zona de Xuringua e Irupagoeta . Pistas buenas con algún tramo algo más técnico y divertido de bajada.",
-     geojsonUrl: "tracks/SenderoMendiaundiTresHayas.geojson", // Archivo GeoJSON para dibujar el mapa 
-     gpxUrl: "tracks/SenderoMendiaundiTresHayas.gpx", 
-      wikilocUrl: "https://loc.wiki/t/278435093?wa=sc",
-      startLat: 42.989, 
-      startLng: -1.333 
-    },
-     { 
-      id: 2,
-      name: "Espinal, Ureta y Cueva Lezestali desde Burguete", 
-      distKm: 31, 
-      denvM: 663, 
-      timeMin: 165,
-      timeStr: "2h 45m BTT",
-      diff: "Fácil",     // Fácil, Media o Dura
-      desc: "Ruta desde Burguete hacia Espinal, se cruza hacia Sorogain hasta la pista asfaltada que lleva al cruce hacia Ureta. De Ureta por pistas y senderos pasamos por Esnotz y la cueva Lezestali para acabar la ruta por el sendero de la Calzada Ronana hasta el Camping de Espinal.",
-      geojsonUrl: "tracks/EspinalUretaLezestali.geojson", // Archivo GeoJSON para dibujar el mapa
-      gpxUrl: "tracks/EspinalUretaLezestali.gpx",   // Archivo GPX para la descarga directa
-      wikilocUrl: "https://loc.wiki/t/277886516?wa=sc",
-      startLat: 42.992,    // Primeras dos coordenadas del archivo geoson
-      startLng: -1.33 
-    },
-    { 
-      id: 3,
-      name: "Subida exigente a Urkulu", 
-      distKm: 42, 
-      denvM: 1200, 
-      timeMin: 240,
-      timeStr: "4h 00m e-MTB",
-      diff: "Dura", 
-      desc: "Ruta larga de gran desnivel para piernas entrenadas. Vistas impresionantes en la cumbre.",
-      geojsonUrl: "tracks/urkulu-ebike.geojson", // Archivo GeoJSON para dibujar el mapa
-      gpxUrl: "tracks/urkulu-ebike.gpx",   // Archivo GPX para la descarga directa
-      wikilocUrl: "https://loc.wiki/t/279081532?wa=sc",
-      startLat: 43.045, 
-      startLng: -1.241 
-    },
-   { 
-      id: 4,
-      name: "Corona desde Burguete volviendo por Lusarreta", 
-      distKm: 36, 
-      denvM: 975, 
-      timeMin: 200,
-      timeStr: "3h 20m BTT",
-      diff: "Media",     // Fácil, Media o Dura
-      desc: "Ruta desde Burguete subiendo hacia Corona desde Garralda. La bajada se hace hasta Arrieta y por carretera, pasando por Lusarreta, se coge la Senda de la Calzada Romana hasta el Camping de Espinal.",
-      geojsonUrl: "tracks/Corona.geojson", // Archivo GeoJSON para dibujar el mapa
-      gpxUrl: "tracks/Corona.gpx",   // Archivo GPX para la descarga directa
-      wikilocUrl: "https://loc.wiki/t/281583168?wa=sc",
-      startLat: 42.99,    // Primeras dos coordenadas del archivo geoson
-      startLng: -1.334 
-    },
-   { 
-      id: 5,
-      name: "Fabrica Armas de Orbaitzeta desde Burguete por Argalain y senderos hasta Arrazola", 
-      distKm: 37, 
-      denvM: 947, 
-      timeMin: 202,
-      timeStr: "3h 22m BTT",
-      diff: "Fácil",     // Fácil, Media o Dura
-      desc: "Ruta con la fantástica bajada de Arlagain a la Fábrica de Armas, luego por asfalto hasta pasar el collado de Azpegi. En la bajada del collado se coge la GR12 (y GRT8) para rodear el monte Mendilatz hasta Arrazola combinando preciosos senderos con pistas por un paraje muy bonito. La vuelta desde la Fábrica por la Eurovelo 3 sin olvidarnos de la ultima bajada desde el collado de Nabala por Txolus",
-      geojsonUrl: "tracks/FabricaArrazola.geojson", // Archivo GeoJSON para dibujar el mapa
-      gpxUrl: "tracks/FabricaArrazola.gpx",   // Archivo GPX para la descarga directa
-      wikilocUrl: "https://loc.wiki/t/230576176?wa=sc",
-      startLat: 42.989,    // Primeras dos coordenadas del archivo geoson
-      startLng: -1.33 
-    },
-   { 
-      id: 6,
-      name: "Vuelta pistera al Urkulu desde Burguete", 
-      distKm: 49, 
-      denvM: 1210, 
-      timeMin: 240,
-      timeStr: "4h 00m e-MTB",
-      diff: "Fácil",     // Fácil, Media o Dura
-      desc: "Ruta desde Burguete perfecta para días de barro ya que es toda por pistas y asfalto. A pesar de eso es una ruta muy bonita con unas vistas fantásticas sobre todo en la zona de Azpegi.",
-      geojsonUrl: "tracks/VueltaUrkuluPistera-eBike.geojson", // Archivo GeoJSON para dibujar el mapa
-      gpxUrl: "tracks/VueltaUrkuluPistera-eBike.gpx",   // Archivo GPX para la descarga directa
-      wikilocUrl: "https://loc.wiki/t/213978771?wa=sc",
-      startLat: 42.990,    // Primeras dos coordenadas del archivo geoson
-      startLng: -1.334 
-    }
-  ];
+  // Las rutas se cargan desde rutas.json (lo genera scripts/build_routes.py)
+  let routes = [];
+  const geoCache = {};
+  let renderToken = 0;
+  function getGeo(url) {
+    if (!geoCache[url]) geoCache[url] = fetch(url).then(res => res.json());
+    return geoCache[url];
+  }
 
   let mainMap, modalMap, currentGpxLayer, mainMarkers = [];
 
@@ -452,6 +366,7 @@ function renderRoutes(data) {
   // 1. Limpiar marcadores y tracks anteriores del mapa principal
   mainMarkers.forEach(m => mainMap.removeLayer(m));
   mainMarkers = [];
+  const token = ++renderToken;
 
   if (data.length === 0) {
     list.innerHTML = '<div class="no-routes">No hay rutas que coincidan con estos filtros.</div>';
@@ -464,7 +379,7 @@ function renderRoutes(data) {
   data.forEach(r => {
     // 2. Crear marcador
     const marker = L.marker([r.startLat, r.startLng])
-      .bindPopup(`<b>${r.name}</b><br>${r.distKm} km | +${r.denvM} m<br><a href="#" onclick="openModal(${r.id}); return false;">Ver ficha</a>`);
+      .bindPopup(`<b>${r.name}</b><br>${r.distKm} km | +${r.denvM} m<br><a href="#" onclick="openModal('${r.id}'); return false;">Ver ficha</a>`);
     
     marker.addTo(mainMap);
     mainMarkers.push(marker);
@@ -472,9 +387,9 @@ function renderRoutes(data) {
 
     // 3. Cargar y pintar el track GeoJSON en el mapa principal
     if (r.geojsonUrl) {
-      fetch(r.geojsonUrl)
-        .then(res => res.json())
+      getGeo(r.geojsonUrl)
         .then(geojsonData => {
+          if (token !== renderToken) return;
           const trackLayer = L.geoJSON(geojsonData, {
             style: { color: '#0284c7', weight: 3, opacity: 0.7 }
           }).addTo(mainMap);
@@ -581,8 +496,13 @@ function renderRoutes(data) {
     document.getElementById('modalOverlay').classList.remove('active');
   }
 
-  window.onload = () => {
+  window.onload = async () => {
     initMainMap();
+    try {
+      routes = await (await fetch('rutas.json')).json();
+    } catch (err) {
+      console.error('No se pudo cargar rutas.json', err);
+    }
     renderRoutes(routes);
   };
 </script>

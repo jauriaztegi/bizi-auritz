@@ -1,0 +1,6 @@
+nombre: Subida exigente a Urkulu
+dificultad: Dura
+tipo: e-MTB
+wikiloc: https://loc.wiki/t/279081532?wa=sc
+tiempo: 4h 00m
+descripcion: Ruta larga de gran desnivel para piernas entrenadas. Vistas impresionantes en la cumbre.
