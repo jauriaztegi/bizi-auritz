@@ -100,8 +100,18 @@ def tipo_norm(t):
     return "e-MTB" if norm(t or "").replace("-", "") in ("emtb", "ebike", "electrica") else "MTB"
 
 
+DIFICULTADES = {
+    "facil": "Fácil", "sencilla": "Fácil", "suave": "Fácil",
+    "media": "Media", "moderada": "Media", "normal": "Media",
+    "dura": "Dura", "dificil": "Dura", "exigente": "Dura",
+}
+
+
 def dificultad_norm(d):
-    return {"facil": "Fácil", "media": "Media", "dura": "Dura"}.get(norm(d or ""), "Media")
+    clave = norm(d or "")
+    if clave not in DIFICULTADES:
+        print(f"AVISO: dificultad '{d}' no reconocida; se usa Media")
+    return DIFICULTADES.get(clave, "Media")
 
 
 def main():
