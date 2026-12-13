@@ -1,0 +1,6 @@
+nombre: Circo de Xuringoa y sendero de Artxilo
+dificultad: Facil
+tipo: e-MTB
+wikiloc: https://loc.wiki/t/299453883?wa=sc
+tiempo: 1h 10m
+descripcion: Ruta desde Burguete por la cuesta del cable y el circo de Xuringoa para bajar desde el dolmen de Mendiaundi por el divertido sendero hasta la pista del dolmen de Artxilo
