@@ -1,0 +1,7 @@
+nombre: Puerto de Ibañeta, Collado Lepoeder y Col d'Arnostéguy
+dificultad: Dificil
+tipo: MTB
+wikiloc: https://loc.wiki/t/225666575?wa=sc
+tiempo: 3h 30m
+descripcion: Ruta hacia el Urkulu, que dejaremos a la izquierda en el Col d'Arnostéguy, subiendo al collado de Lepoeder por Ibañeta. Pasamos por la Fábrica de Armas de Orbaiceta y volvemos por la pista desviándonos para hacer el descenso final por Txolux.
+Divertidos descensos desde el Col d'Arnostéguy hacia Azpegi y el de Txolux.
