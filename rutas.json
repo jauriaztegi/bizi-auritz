@@ -221,6 +221,23 @@
   "startLng": -1.33463
  },
  {
+  "id": "MTBELEB101km-2768m-Burg-Ochag.Abo-Bur-_course",
+  "name": "Ochagabía y Abodi",
+  "distKm": 101,
+  "denvM": 2943,
+  "timeMin": 315,
+  "timeStr": "5h 15m e-MTB",
+  "diff": "Dura",
+  "tipo": "e-MTB",
+  "desc": "Ruta desde Burguete a Ochagabía pasando por la Fábrica de Armas de Orbaizeta y el embalse de Irabia. Después de Ochagabía se sube hasta la estación de esquí de Abodipara bajar hacia el camino de ida que ya seguiremos de regreso.",
+  "autor": "Manex",
+  "geojsonUrl": "tracks/MTBELEB101km-2768m-Burg-Ochag.Abo-Bur-_course.geojson",
+  "gpxUrl": "tracks/MTBELEB101km-2768m-Burg-Ochag.Abo-Bur-_course.gpx",
+  "wikilocUrl": "",
+  "startLat": 42.98892,
+  "startLng": -1.33497
+ },
+ {
   "id": "puerto-de-ibaneta-y-col-lindus",
   "name": "Puerto de Ibañeta y Col Lindus",
   "distKm": 25,
