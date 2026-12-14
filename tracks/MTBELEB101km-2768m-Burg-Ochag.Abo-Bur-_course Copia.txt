@@ -1,7 +1,0 @@
-nombre: Ochagabía y Abodi
-dificultad: dificil
-autor: Manex
-tipo: e-MTB
-wikiloc:
-tiempo: 5h 15m
-descripcion: Ruta desde Burguete a Ochagabía pasando por la Fábrica de Armas de Orbaizeta y el embalse de Irabia. Después de Ochagabía se sube hasta la estación de esquí de Abodipara bajar hacia el camino de ida que ya seguiremos de regreso.
