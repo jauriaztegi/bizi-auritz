@@ -1,0 +1,7 @@
+nombre: Ruta de ida a Elizondo 
+dificultad: dificil
+autor: Manex
+tipo: MTB
+wikiloc:
+tiempo: 5h 30m
+descripcion: Ruta de ida entre Burguete y Elizondo pasando junto a Mendiaundi, el Tiratun o el Adi entre otros.

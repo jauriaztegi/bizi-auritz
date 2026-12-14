@@ -1,0 +1,7 @@
+nombre: Vuelta al embalse de Irabia mas recorrido por la sierra de Abodi desde Mendilatz
+dificultad: dificil
+autor: Manex
+tipo: MTB
+wikiloc:
+tiempo: 9h 35m
+descripcion: Esta ruta es igual que otra que parte de Burguete pero está vez quitamos kilómetros haciéndola desde Mendilatz desde donde nos dirigimos a la presa del embalse que rodearemos por el Sur para dirigirnos hacia la Sierra de Abodi llegando hasta la estación de esquí. Volvemos por el paso de las alforjas hacia las casas de Irati para terminar la vuelta al embalse por su lado Norte. Desde la presa cogemos el Canal de Betolegi para llegar a la carretera que sube a la Fábrica para volver a Mendilatz.
